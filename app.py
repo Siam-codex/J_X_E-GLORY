@@ -79,7 +79,7 @@ os.makedirs(TEMPLATES_DIR, exist_ok=True)
 os.makedirs(ASSETS_DIR, exist_ok=True)
 
 TOKEN_CACHE_TTL = 3600
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "JXE")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "SIAM_CODEX")
 
 # Battle Royale Configuration (Strictly BR Mode)
 BR_MODE_ID = 1
@@ -143,19 +143,19 @@ def print_colored(text: str, color: str = Colors.WHITE):
 
 
 def print_success(text: str):
-    print_colored(f"[JXE ✓] {text}", Colors.GREEN)
+    print_colored(f"[SCX ✓] {text}", Colors.GREEN)
 
 
 def print_error(text: str):
-    print_colored(f"[JXE ✗] {text}", Colors.RED)
+    print_colored(f"[SCX ✗] {text}", Colors.RED)
 
 
 def print_warning(text: str):
-    print_colored(f"[JXE !] {text}", Colors.YELLOW)
+    print_colored(f"[SCX !] {text}", Colors.YELLOW)
 
 
 def print_info(text: str):
-    print_colored(f"[JXE i] {text}", Colors.CYAN)
+    print_colored(f"[SCX i] {text}", Colors.CYAN)
 
 
 # ==================== BOT STATE ====================
@@ -431,8 +431,8 @@ def save_users(users: dict):
 def load_coupons() -> dict:
     if not os.path.exists(COUPONS_FILE):
         default_coupons = {
-            "JXE-PRO-GLORY": {"credits": 500, "created": time.time(), "used_by": None},
-            "JXE-WELCOME": {"credits": 50, "created": time.time(), "used_by": None},
+            "SCX-PRO-GLORY": {"credits": 500, "created": time.time(), "used_by": None},
+            "SCX-WELCOME": {"credits": 50, "created": time.time(), "used_by": None},
         }
         save_coupons(default_coupons)
         return default_coupons
